@@ -1,11 +1,11 @@
-# 🚀 DevOps Interview 2026 — шпаргалка-курс для подготовки к собеседованию
+# 🚀 DevOps Interview 2027 — шпаргалка-курс для подготовки к собеседованию
 
-> Всё, что спрашивают на собеседованиях DevOps / SRE / Platform Engineer в 2026 году — в одном репозитории.
+> Всё, что спрашивают на собеседованиях DevOps / SRE / Platform Engineer в 2027 году — в одном репозитории.
 > Короткая теория, команды, типовые вопросы с ответами, задачи live-coding и «ловушки» интервьюеров.  🖥 [Самая большая коллекция информации для собесов и практик  DevOps специалиста лежит здесь](https://t.me/+7HWlD5t-Zqw2YjMy) | Сложные концепции DevOps на
 
 ![level](https://img.shields.io/badge/level-Junior%20→%20Senior-blue)
 ![lang](https://img.shields.io/badge/язык-русский-red)
-![year](https://img.shields.io/badge/актуально-2026-green)
+![year](https://img.shields.io/badge/актуально-2027-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ---
@@ -16,7 +16,7 @@
 
 ## 📚 Оглавление
 
-- [00. Как устроено собеседование DevOps в 2026](#m00)
+- [00. Как устроено собеседование DevOps в 2027](#m00)
 - [01. Linux](#m01)
 - [02. Сети](#m02)
 - [03. Git](#m03)
@@ -34,10 +34,10 @@
 - [15. Soft skills, HR и переговоры](#m15)
 - [🏋️ Практикум: 55 задач с решениями](#practice)
 - [⚡ DevOps-шпаргалка на одной странице](#cheatsheet)
-- [❓ 150 вопросов с собеседований DevOps 2026](#questions)
-- [🗺️ Дорожная карта DevOps 2026](#roadmap)
+- [❓ 150 вопросов с собеседований DevOps 2027](#questions)
+- [🗺️ Дорожная карта DevOps 2027](#roadmap)
 
-## 🔥 Что изменилось в DevOps-собеседованиях к 2026
+## 🔥 Что изменилось в DevOps-собеседованиях к 2027
 
 
 - **Platform Engineering** и Internal Developer Platform (Backstage, Port) — частая тема для Middle+.
@@ -56,7 +56,7 @@
 
 <a id="m00"></a>
 
-# 00. Как устроено собеседование DevOps в 2026
+# 00. Как устроено собеседование DevOps в 2027
 
 ## Типичные этапы
 
@@ -569,7 +569,7 @@ git blame -L 10,20 file
 ```
 
 ## Стратегии ветвления
-- **Trunk-based** — короткие ветки, частые мержи в main, feature flags. Стандарт для CI/CD в 2026.
+- **Trunk-based** — короткие ветки, частые мержи в main, feature flags. Стандарт для CI/CD в 2027.
 - **GitHub Flow** — main + feature-ветки + PR.
 - **GitFlow** — develop/release/hotfix; для релизных циклов, сейчас считается тяжеловесным.
 
@@ -1052,7 +1052,7 @@ lint → unit tests → build → SAST/SCA → image build → scan → push (+s
 - Пайплайн как код, в репо.
 - Неизменяемые артефакты, версии из git SHA/semver.
 
-## Инструменты (2026)
+## Инструменты (2027)
 | Инструмент | Комментарий |
 |------------|-------------|
 | GitLab CI | Самый частый в РФ, `.gitlab-ci.yml`, runners |
@@ -1668,7 +1668,7 @@ groups:
 - **Sampling**: head-based (решение в начале) vs tail-based (в коллекторе, сохраняем ошибки и медленные).
 
 ## OpenTelemetry
-Вендор-нейтральный стандарт: API/SDK для языков + **OTel Collector** (receivers → processors → exporters) + протокол OTLP. Автоинструментация, в т.ч. через eBPF (Grafana Beyla / OBI). Стандарт де-факто в 2026.
+Вендор-нейтральный стандарт: API/SDK для языков + **OTel Collector** (receivers → processors → exporters) + протокол OTLP. Автоинструментация, в т.ч. через eBPF (Grafana Beyla / OBI). Стандарт де-факто в 2027.
 
 ## Grafana
 Дашборды, алерты, источники данных (Prometheus, Loki, Tempo, ClickHouse). Дашборды как код (Grafonnet, provisioning, Terraform). Стек **LGTM**: Loki, Grafana, Tempo, Mimir.
@@ -4283,7 +4283,7 @@ STAR. 3 истории: инцидент, автоматизация, ошибк
 
 <a id="questions"></a>
 
-# ❓ 150 вопросов с собеседований DevOps 2026
+# ❓ 150 вопросов с собеседований DevOps 2027
 
 > Закрой ответ, ответь вслух, потом раскрой ▶️ и проверь себя.
 > 🟢 Junior · 🟡 Middle · 🔴 Senior
@@ -4478,7 +4478,7 @@ STAR. 3 истории: инцидент, автоматизация, ошибк
 
 <a id="roadmap"></a>
 
-# 🗺️ Дорожная карта DevOps 2026
+# 🗺️ Дорожная карта DevOps 2027
 
 ```
 Linux + сети + Git
